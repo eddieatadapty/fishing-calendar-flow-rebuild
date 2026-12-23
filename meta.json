@@ -1,0 +1,20 @@
+{
+ "flows": [
+  {"channel": "Meta", "ad": "Know when the fish are biting", "headline": "You’re not a bad angler. You’re just early.", "paywall_opens_on": "Never miss the walleye bite again", "note": "today’s next bite window and a bite alert 30 minutes before it, before any price"},
+  {"channel": "Meta", "ad": "Is Today a Good Fishing Day?", "headline": "Got one day off? Make it count.", "paywall_opens_on": "See all 30 days, rated, before you book the day off", "note": "their best day this week named before any price: Saturday at 86%"},
+  {"channel": "Meta", "ad": "Proof, not a fish story", "headline": "Forgot the tape? Proof, not a fish story.", "paywall_opens_on": "Every personal best, measured and kept", "note": "a catch measured and logged in their catch card before any price; 4.4 from 12K ratings above the plans"}
+ ],
+ "prices": {"yearly": "$18.99", "monthly": "$3.49", "trial": "none", "source": "App Store listing (US)"},
+ "today": {"text": "every install, whichever ad it came from, lands on the same calendar for Current GPS", "source": "audit_frames"},
+ "asks": ["What are you fishing for?", "Which days can you go this week?", "What do you want to keep?"],
+ "rebuild": "each Meta ad opens its own first launch: the ad’s words first, one question, the ad’s answer before the price, a paywall that names what they came for",
+ "ideas": [
+  {"n": 1, "title": "Answer the ad before the price", "screen": "First win", "outcome": "CR +10–20%"},
+  {"n": 2, "title": "Name their fish on the paywall", "screen": "Paywall", "outcome": "CR +5–10%"},
+  {"n": 3, "title": "Open on the ad’s own words", "screen": "Arrive", "outcome": "CR +5–10%"},
+  {"n": 4, "title": "Make the yearly saving impossible to miss", "screen": "Paywall", "outcome": "ARPU +5–15%"},
+  {"n": 5, "title": "Put your 4.4 by the button", "screen": "Paywall", "outcome": "CR +5–10%"}
+ ],
+ "liveUrl": "https://eddieatadapty.github.io/fishing-calendar-flow-rebuild/",
+ "languages": ["en", "it"]
+}
